@@ -2,9 +2,9 @@ import re, json, shutil
 from pathlib import Path
 
 # ===== ISI DATA ANDA =====
-WA = ""  # contoh: 6281234567890
-EMAIL = "[EMAIL]"
-KECAMATAN = "[KECAMATAN]"
+WA = "62895346796900"  # contoh: 6281234567890
+EMAIL = "absrenv@protonmail.com"
+KECAMATAN = "Martapura"
 # =========================
 NAMA = "Media Teknologi Martapura"
 SITE = "https://jasapembuatanwebokutimur.great-site.net"
