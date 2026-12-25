@@ -23,6 +23,8 @@ jobs:
 
       - run: npm ci --no-audit --no-fund
 
+      - run: python3 sesuaikan.py
+
       - run: npm run build -- --site https://jasapembuatanwebokutimur.great-site.net
 
       - uses: SamKirkland/FTP-Deploy-Action@v4.3.5
